@@ -49,6 +49,10 @@ PRODUCT_VENDOR_PROPERTIES += \
 PRODUCT_PACKAGES += \
     LunarisDolby
 
+# DSP Volume Synchronizer
+PRODUCT_PACKAGES += \
+    DSPVolumeSynchronizer
+
 # USE_HWDAP must be defined before inheriting this product file.
 $(call soong_config_set_bool,dolby_codec2,use_hwdap,$(USE_HWDAP))
 
